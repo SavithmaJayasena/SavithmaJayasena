@@ -19,8 +19,6 @@ Outside of coding, I study Japanese and help organise student tech events.
 
 ### What I build with
 
-| <img src="https://skillicons.dev/icons?i=react" width="38" alt=""> | <img src="https://skillicons.dev/icons?i=js" width="38" alt=""> | <img src="https://skillicons.dev/icons?i=html" width="38" alt=""> | <img src="https://skillicons.dev/icons?i=css" width="38" alt=""> |
-| :---: | :---: | :---: | :---: |
-| React | JavaScript | HTML | CSS |
-| <img src="https://skillicons.dev/icons?i=php" width="38" alt=""> | <img src="https://skillicons.dev/icons?i=cs" width="38" alt=""> | <img src="https://skillicons.dev/icons?i=mysql" width="38" alt=""> | <img src="https://skillicons.dev/icons?i=git" width="38" alt=""> |
-| PHP | C# | MySQL | Git |
+| <img src="https://skillicons.dev/icons?i=react" width="36" alt=""> | <img src="https://skillicons.dev/icons?i=js" width="36" alt=""> | <img src="https://skillicons.dev/icons?i=html" width="36" alt=""> | <img src="https://skillicons.dev/icons?i=css" width="36" alt=""> | <img src="https://skillicons.dev/icons?i=php" width="36" alt=""> | <img src="https://skillicons.dev/icons?i=cs" width="36" alt=""> | <img src="https://skillicons.dev/icons?i=mysql" width="36" alt=""> | <img src="https://skillicons.dev/icons?i=git" width="36" alt=""> |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| React | JavaScript | HTML | CSS | PHP | C# | MySQL | Git |
