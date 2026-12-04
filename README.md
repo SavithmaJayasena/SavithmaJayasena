@@ -1,14 +1,26 @@
-# 💫 Hello,👋 I'm Savithma Jayasena:
-🌱 I'm an Computer Science undergraduate at University of Colombo, School of Computing 
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D142B,55:263F75,100:647FCA&amp;height=190&amp;section=header&amp;text=Savithma%20Jayasena&amp;fontColor=F5F8FF&amp;fontSize=42&amp;fontAlignY=38" alt="Savithma Jayasena">
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/savithma-jayasena-136b34358/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:savithmajayasena@gmail.com) 
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=17&amp;pause=1600&amp;color=5981D3&amp;center=true&amp;vCenter=true&amp;width=360&amp;height=35&amp;lines=Building+web+and+desktop+apps;Exploring+mobile+development" alt="Building web and desktop apps. Exploring mobile development.">
 
-## 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-## 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=SavithmaJayasena&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=SavithmaJayasena&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=SavithmaJayasena&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+  <p><strong>Computer Science undergraduate at UCSC</strong> · Sri Lanka</p>
 
+  <a href="https://www.linkedin.com/in/savithma-jayasena-136b34358/"><img src="https://img.shields.io/badge/LinkedIn-2D4F89?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:savithmajayasena@gmail.com"><img src="https://img.shields.io/badge/Email-2D4F89?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
+</div>
 
+<br>
+
+### A little about me
+
+I'm a second-year Computer Science student who enjoys turning everyday problems into software people can use. I'm especially interested in how a small design decision can make an app easier to use.
+
+Outside of coding, I study Japanese and help organise student tech events.
+
+### What I build with
+
+| <img src="https://skillicons.dev/icons?i=react" width="38" alt=""> | <img src="https://skillicons.dev/icons?i=js" width="38" alt=""> | <img src="https://skillicons.dev/icons?i=html" width="38" alt=""> | <img src="https://skillicons.dev/icons?i=css" width="38" alt=""> |
+| :---: | :---: | :---: | :---: |
+| React | JavaScript | HTML | CSS |
+| <img src="https://skillicons.dev/icons?i=php" width="38" alt=""> | <img src="https://skillicons.dev/icons?i=cs" width="38" alt=""> | <img src="https://skillicons.dev/icons?i=mysql" width="38" alt=""> | <img src="https://skillicons.dev/icons?i=git" width="38" alt=""> |
+| PHP | C# | MySQL | Git |
