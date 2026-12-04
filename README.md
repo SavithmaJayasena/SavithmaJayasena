@@ -19,6 +19,31 @@ Outside of coding, I study Japanese and help organise student tech events.
 
 ### What I build with
 
-| <img src="https://skillicons.dev/icons?i=react" width="36" alt=""> | <img src="https://skillicons.dev/icons?i=js" width="36" alt=""> | <img src="https://skillicons.dev/icons?i=html" width="36" alt=""> | <img src="https://skillicons.dev/icons?i=css" width="36" alt=""> | <img src="https://skillicons.dev/icons?i=php" width="36" alt=""> | <img src="https://skillicons.dev/icons?i=cs" width="36" alt=""> | <img src="https://skillicons.dev/icons?i=mysql" width="36" alt=""> | <img src="https://skillicons.dev/icons?i=git" width="36" alt=""> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| React | JavaScript | HTML | CSS | PHP | C# | MySQL | Git |
+<table align="center">
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=react" width="36" alt=""><br>React</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=js" width="36" alt=""><br>JavaScript</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=html" width="36" alt=""><br>HTML</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=css" width="36" alt=""><br>CSS</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=php" width="36" alt=""><br>PHP</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=cs" width="36" alt=""><br>C#</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=mysql" width="36" alt=""><br>MySQL</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=git" width="36" alt=""><br>Git</td>
+  </tr>
+</table>
+
+<h3 align="center">GitHub activity</h3>
+
+<p align="center">
+  <a href="https://github.com/SavithmaJayasena#contribution-activity">
+    <img width="460" src="https://streak-stats.demolab.com/?user=SavithmaJayasena&amp;hide_border=true&amp;background=00000000&amp;ring=799EF4&amp;fire=799EF4&amp;stroke=6B7280&amp;currStreakNum=799EF4&amp;sideNums=799EF4&amp;currStreakLabel=799EF4&amp;sideLabels=799EF4&amp;dates=808A9D" alt="Total GitHub contributions, current streak, and longest streak">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/SavithmaJayasena#contribution-activity">
+    <img width="680" src="https://ghchart.rshah.org/5B7FD6/SavithmaJayasena" alt="Savithma Jayasena's blue GitHub contribution calendar">
+  </a>
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D142B,55:263F75,100:647FCA&amp;height=75&amp;section=footer" alt="">
